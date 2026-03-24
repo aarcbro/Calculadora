@@ -1,4 +1,5 @@
 public class Calculadora {
+	// Versión 1.0.0 preparada para producción
     public int sumar(int a, int b) {
         return a + b;
     }
